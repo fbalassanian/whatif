@@ -1,6 +1,6 @@
 {
  "_comment": "Generado por scripts/build_universe.py. No editar a mano: los cambios se pisan en la próxima corrida.",
- "generated": "2026-12-02",
+ "generated": "2027-01-02",
  "assets": [
   {
    "id": "SPY",
@@ -789,12 +789,6 @@
    "yahoo": "AMD"
   },
   {
-   "id": "AES",
-   "name": "AES (AES)",
-   "group": "Acciones EE.UU.",
-   "yahoo": "AES"
-  },
-  {
    "id": "AFL",
    "name": "Aflac (AFL)",
    "group": "Acciones EE.UU.",
@@ -829,12 +823,6 @@
    "name": "Albemarle (ALB)",
    "group": "Acciones EE.UU.",
    "yahoo": "ALB"
-  },
-  {
-   "id": "ARE",
-   "name": "Alexandria Real Estate Equities (ARE)",
-   "group": "Acciones EE.UU.",
-   "yahoo": "ARE"
   },
   {
    "id": "ALGN",
@@ -1119,12 +1107,6 @@
    "yahoo": "BBY"
   },
   {
-   "id": "TECH",
-   "name": "Bio-Techne (TECH)",
-   "group": "Acciones EE.UU.",
-   "yahoo": "TECH"
-  },
-  {
    "id": "BIIB",
    "name": "Biogen (BIIB)",
    "group": "Acciones EE.UU.",
@@ -1339,6 +1321,12 @@
    "name": "Charter Communications (CHTR)",
    "group": "Acciones EE.UU.",
    "yahoo": "CHTR"
+  },
+  {
+   "id": "LNG",
+   "name": "Cheniere Energy (LNG)",
+   "group": "Acciones EE.UU.",
+   "yahoo": "LNG"
   },
   {
    "id": "CVX",
@@ -2679,12 +2667,6 @@
    "yahoo": "MS"
   },
   {
-   "id": "MOS",
-   "name": "Mosaic (MOS)",
-   "group": "Acciones EE.UU.",
-   "yahoo": "MOS"
-  },
-  {
    "id": "MSI",
    "name": "Motorola Solutions (MSI)",
    "group": "Acciones EE.UU.",
@@ -3111,10 +3093,22 @@
    "yahoo": "HOOD"
   },
   {
+   "id": "RKT",
+   "name": "Rocket Companies (RKT)",
+   "group": "Acciones EE.UU.",
+   "yahoo": "RKT"
+  },
+  {
    "id": "ROK",
    "name": "Rockwell Automation (ROK)",
    "group": "Acciones EE.UU.",
    "yahoo": "ROK"
+  },
+  {
+   "id": "ROIV",
+   "name": "Roivant Sciences (ROIV)",
+   "group": "Acciones EE.UU.",
+   "yahoo": "ROIV"
   },
   {
    "id": "ROL",
@@ -3193,6 +3187,12 @@
    "name": "ServiceNow (NOW)",
    "group": "Acciones EE.UU.",
    "yahoo": "NOW"
+  },
+  {
+   "id": "SN",
+   "name": "SharkNinja (SN)",
+   "group": "Acciones EE.UU.",
+   "yahoo": "SN"
   },
   {
    "id": "SHW",
@@ -3765,10 +3765,10 @@
    "yahoo": "ZTS"
   },
   {
-   "id": "ALNY",
-   "name": "Alnylam Pharmaceuticals (ALNY)",
+   "id": "ANT",
+   "name": "Anthropic (ANT)",
    "group": "Acciones EE.UU.",
-   "yahoo": "ALNY"
+   "yahoo": "ANT"
   },
   {
    "id": "ARM",
@@ -3795,16 +3795,16 @@
    "yahoo": "CCEP"
   },
   {
-   "id": "CRWV",
-   "name": "CoreWeave (CRWV)",
-   "group": "Acciones EE.UU.",
-   "yahoo": "CRWV"
-  },
-  {
    "id": "FER",
    "name": "Ferrovial (FER)",
    "group": "Acciones EE.UU.",
    "yahoo": "FER"
+  },
+  {
+   "id": "MDLN",
+   "name": "Medline (MDLN)",
+   "group": "Acciones EE.UU.",
+   "yahoo": "MDLN"
   },
   {
    "id": "MSTR",
@@ -3897,12 +3897,6 @@
    "cm": "zec"
   },
   {
-   "id": "DOGE",
-   "name": "Dogecoin (DOGE)",
-   "group": "Cripto",
-   "cm": "doge"
-  },
-  {
    "id": "LEO",
    "name": "UNUS SED LEO (LEO)",
    "group": "Cripto",
@@ -3915,6 +3909,12 @@
    "cm": "xmr"
   },
   {
+   "id": "DOGE",
+   "name": "Dogecoin (DOGE)",
+   "group": "Cripto",
+   "cm": "doge"
+  },
+  {
    "id": "LINK",
    "name": "Chainlink (LINK)",
    "group": "Cripto",
@@ -3925,6 +3925,12 @@
    "name": "Cardano (ADA)",
    "group": "Cripto",
    "cm": "ada"
+  },
+  {
+   "id": "CC",
+   "name": "Canton (CC)",
+   "group": "Cripto",
+   "cm": "cc"
   },
   {
    "id": "XLM",
@@ -3951,12 +3957,6 @@
    "cm": "ltc"
   },
   {
-   "id": "CC",
-   "name": "Canton (CC)",
-   "group": "Cripto",
-   "cm": "cc"
-  },
-  {
    "id": "UNI",
    "name": "Uniswap (UNI)",
    "group": "Cripto",
@@ -3975,34 +3975,10 @@
    "cm": "sui"
   },
   {
-   "id": "GRAM",
-   "name": "Gram (prev. Toncoin) (GRAM)",
-   "group": "Cripto",
-   "cm": "gram"
-  },
-  {
    "id": "HBAR",
    "name": "Hedera (HBAR)",
    "group": "Cripto",
    "cm": "hbar"
-  },
-  {
-   "id": "SHIB",
-   "name": "Shiba Inu (SHIB)",
-   "group": "Cripto",
-   "cm": "shib"
-  },
-  {
-   "id": "TAO",
-   "name": "Bittensor (TAO)",
-   "group": "Cripto",
-   "yahoo": "TAO22974-USD"
-  },
-  {
-   "id": "CRO",
-   "name": "Cronos (CRO)",
-   "group": "Cripto",
-   "cm": "cro"
   },
   {
    "id": "OKB",
@@ -4011,64 +3987,10 @@
    "cm": "okb"
   },
   {
-   "id": "QNT",
-   "name": "Quant (QNT)",
+   "id": "GRAM",
+   "name": "Gram (prev. Toncoin) (GRAM)",
    "group": "Cripto",
-   "cm": "qnt"
-  },
-  {
-   "id": "M",
-   "name": "MemeCore (M)",
-   "group": "Cripto",
-   "yahoo": "M35491-USD"
-  },
-  {
-   "id": "AAVE",
-   "name": "Aave (AAVE)",
-   "group": "Cripto",
-   "cm": "aave"
-  },
-  {
-   "id": "ENA",
-   "name": "Ethena (ENA)",
-   "group": "Cripto",
-   "cm": "ena"
-  },
-  {
-   "id": "PEPE",
-   "name": "Pepe (PEPE)",
-   "group": "Cripto",
-   "cm": "pepe"
-  },
-  {
-   "id": "ONDO",
-   "name": "Ondo (ONDO)",
-   "group": "Cripto",
-   "cm": "ondo"
-  },
-  {
-   "id": "ASTER",
-   "name": "Aster (ASTER)",
-   "group": "Cripto",
-   "cm": "aster"
-  },
-  {
-   "id": "PUMP",
-   "name": "Pump.fun (PUMP)",
-   "group": "Cripto",
-   "cm": "pump"
-  },
-  {
-   "id": "JST",
-   "name": "JUST (JST)",
-   "group": "Cripto",
-   "cm": "jst"
-  },
-  {
-   "id": "MNT",
-   "name": "Mantle (MNT)",
-   "group": "Cripto",
-   "cm": "mnt"
+   "cm": "gram"
   },
   {
    "id": "VVV",
@@ -4077,52 +3999,58 @@
    "cm": "vvv"
   },
   {
-   "id": "DOT",
-   "name": "Polkadot (DOT)",
+   "id": "TAO",
+   "name": "Bittensor (TAO)",
    "group": "Cripto",
-   "cm": "dot"
+   "yahoo": "TAO22974-USD"
   },
   {
-   "id": "ICP",
-   "name": "Internet Computer (ICP)",
+   "id": "SHIB",
+   "name": "Shiba Inu (SHIB)",
    "group": "Cripto",
-   "cm": "icp"
+   "cm": "shib"
   },
   {
-   "id": "BGB",
-   "name": "Bitget Token (BGB)",
+   "id": "CRO",
+   "name": "Cronos (CRO)",
    "group": "Cripto",
-   "yahoo": "BGB-USD"
+   "cm": "cro"
   },
   {
-   "id": "MORPHO",
-   "name": "Morpho (MORPHO)",
+   "id": "ENA",
+   "name": "Ethena (ENA)",
    "group": "Cripto",
-   "cm": "morpho"
+   "cm": "ena"
   },
   {
-   "id": "WLD",
-   "name": "Worldcoin (WLD)",
+   "id": "PUMP",
+   "name": "Pump.fun (PUMP)",
    "group": "Cripto",
-   "cm": "wld"
+   "cm": "pump"
   },
   {
-   "id": "ETC",
-   "name": "Ethereum Classic (ETC)",
+   "id": "QNT",
+   "name": "Quant (QNT)",
    "group": "Cripto",
-   "cm": "etc"
+   "cm": "qnt"
   },
   {
-   "id": "ZRO",
-   "name": "LayerZero (ZRO)",
+   "id": "PEPE",
+   "name": "Pepe (PEPE)",
    "group": "Cripto",
-   "cm": "zro"
+   "cm": "pepe"
   },
   {
-   "id": "ARB",
-   "name": "Arbitrum (ARB)",
+   "id": "AAVE",
+   "name": "Aave (AAVE)",
    "group": "Cripto",
-   "cm": "arb"
+   "cm": "aave"
+  },
+  {
+   "id": "JST",
+   "name": "JUST (JST)",
+   "group": "Cripto",
+   "cm": "jst"
   },
   {
    "id": "PIEVERSE",
@@ -4131,34 +4059,10 @@
    "cm": "pieverse"
   },
   {
-   "id": "KCS",
-   "name": "KuCoin Token (KCS)",
+   "id": "ASTER",
+   "name": "Aster (ASTER)",
    "group": "Cripto",
-   "yahoo": "KCS-USD"
-  },
-  {
-   "id": "NIGHT",
-   "name": "Midnight (NIGHT)",
-   "group": "Cripto",
-   "yahoo": "NIGHT-USD"
-  },
-  {
-   "id": "POL",
-   "name": "Polygon (prev. MATIC) (POL)",
-   "group": "Cripto",
-   "cm": "pol"
-  },
-  {
-   "id": "JUP",
-   "name": "Jupiter (JUP)",
-   "group": "Cripto",
-   "cm": "jup"
-  },
-  {
-   "id": "GT",
-   "name": "GateToken (GT)",
-   "group": "Cripto",
-   "cm": "gt"
+   "cm": "aster"
   },
   {
    "id": "ALGO",
@@ -4167,10 +4071,112 @@
    "cm": "algo"
   },
   {
+   "id": "MORPHO",
+   "name": "Morpho (MORPHO)",
+   "group": "Cripto",
+   "cm": "morpho"
+  },
+  {
+   "id": "DOT",
+   "name": "Polkadot (DOT)",
+   "group": "Cripto",
+   "cm": "dot"
+  },
+  {
+   "id": "M",
+   "name": "MemeCore (M)",
+   "group": "Cripto",
+   "yahoo": "M35491-USD"
+  },
+  {
+   "id": "WLD",
+   "name": "Worldcoin (WLD)",
+   "group": "Cripto",
+   "cm": "wld"
+  },
+  {
+   "id": "BGB",
+   "name": "Bitget Token (BGB)",
+   "group": "Cripto",
+   "yahoo": "BGB-USD"
+  },
+  {
+   "id": "ICP",
+   "name": "Internet Computer (ICP)",
+   "group": "Cripto",
+   "cm": "icp"
+  },
+  {
+   "id": "ETC",
+   "name": "Ethereum Classic (ETC)",
+   "group": "Cripto",
+   "cm": "etc"
+  },
+  {
+   "id": "PI",
+   "name": "Pi (PI)",
+   "group": "Cripto",
+   "yahoo": "PI35697-USD"
+  },
+  {
+   "id": "NIGHT",
+   "name": "Midnight (NIGHT)",
+   "group": "Cripto",
+   "yahoo": "NIGHT-USD"
+  },
+  {
+   "id": "GT",
+   "name": "GateToken (GT)",
+   "group": "Cripto",
+   "cm": "gt"
+  },
+  {
+   "id": "ONDO",
+   "name": "Ondo (ONDO)",
+   "group": "Cripto",
+   "cm": "ondo"
+  },
+  {
+   "id": "ARB",
+   "name": "Arbitrum (ARB)",
+   "group": "Cripto",
+   "cm": "arb"
+  },
+  {
+   "id": "JUP",
+   "name": "Jupiter (JUP)",
+   "group": "Cripto",
+   "cm": "jup"
+  },
+  {
    "id": "KAS",
    "name": "Kaspa (KAS)",
    "group": "Cripto",
    "cm": "kas"
+  },
+  {
+   "id": "STRK",
+   "name": "Starknet (STRK)",
+   "group": "Cripto",
+   "cm": "strk"
+  },
+  {
+   "id": "LIT-USD",
+   "name": "Lighter (LIT)",
+   "group": "Cripto",
+   "yahoo": "LIT39125-USD"
+  },
+  {
+   "id": "MNT",
+   "name": "Mantle (MNT)",
+   "group": "Cripto",
+   "cm": "mnt"
+  },
+  {
+   "id": "POL",
+   "name": "Polygon (prev. MATIC) (POL)",
+   "group": "Cripto",
+   "cm": "pol"
   },
   {
    "id": "RENDER",
@@ -4179,10 +4185,16 @@
    "cm": "render"
   },
   {
-   "id": "LIT-USD",
-   "name": "Lighter (LIT)",
+   "id": "XDC",
+   "name": "XDC Network (XDC)",
    "group": "Cripto",
-   "yahoo": "LIT39125-USD"
+   "cm": "xdc"
+  },
+  {
+   "id": "CAKE",
+   "name": "Pancake (CAKE)",
+   "group": "Cripto",
+   "cm": "cake"
   },
   {
    "id": "ATOM",
@@ -4197,28 +4209,10 @@
    "cm": "inj"
   },
   {
-   "id": "XDC",
-   "name": "XDC Network (XDC)",
+   "id": "ZRO",
+   "name": "LayerZero (ZRO)",
    "group": "Cripto",
-   "cm": "xdc"
-  },
-  {
-   "id": "PI",
-   "name": "Pi (PI)",
-   "group": "Cripto",
-   "yahoo": "PI35697-USD"
-  },
-  {
-   "id": "STX-USD",
-   "name": "Stacks (STX)",
-   "group": "Cripto",
-   "cm": "stx"
-  },
-  {
-   "id": "CAKE",
-   "name": "Pancake (CAKE)",
-   "group": "Cripto",
-   "cm": "cake"
+   "cm": "zro"
   },
   {
    "id": "DASH-USD",
@@ -4227,82 +4221,10 @@
    "cm": "dash"
   },
   {
-   "id": "ETHFI",
-   "name": "ether.fi (ETHFI)",
+   "id": "KCS",
+   "name": "KuCoin Token (KCS)",
    "group": "Cripto",
-   "cm": "ethfi"
-  },
-  {
-   "id": "FIL",
-   "name": "Filecoin (FIL)",
-   "group": "Cripto",
-   "cm": "fil"
-  },
-  {
-   "id": "FLR",
-   "name": "Flare (FLR)",
-   "group": "Cripto",
-   "cm": "flr"
-  },
-  {
-   "id": "NEXO",
-   "name": "Nexo (NEXO)",
-   "group": "Cripto",
-   "cm": "nexo"
-  },
-  {
-   "id": "VET",
-   "name": "VeChain (VET)",
-   "group": "Cripto",
-   "cm": "vet"
-  },
-  {
-   "id": "PYTH",
-   "name": "Pyth Network (PYTH)",
-   "group": "Cripto",
-   "cm": "pyth"
-  },
-  {
-   "id": "RAY",
-   "name": "Raydium (RAY)",
-   "group": "Cripto",
-   "cm": "ray"
-  },
-  {
-   "id": "WLFI",
-   "name": "World Liberty Financial (WLFI)",
-   "group": "Cripto",
-   "cm": "wlfi"
-  },
-  {
-   "id": "APT",
-   "name": "Aptos (APT)",
-   "group": "Cripto",
-   "cm": "apt"
-  },
-  {
-   "id": "TIA",
-   "name": "Celestia (TIA)",
-   "group": "Cripto",
-   "cm": "tia"
-  },
-  {
-   "id": "AERO",
-   "name": "Aero (AERO)",
-   "group": "Cripto",
-   "cm": "aero"
-  },
-  {
-   "id": "KITE",
-   "name": "Kite (KITE)",
-   "group": "Cripto",
-   "cm": "kite"
-  },
-  {
-   "id": "FET",
-   "name": "Artificial Superintelligence Alliance (FET)",
-   "group": "Cripto",
-   "cm": "fet"
+   "yahoo": "KCS-USD"
   },
   {
    "id": "BTT",
@@ -4311,16 +4233,58 @@
    "yahoo": "BTT-USD"
   },
   {
-   "id": "SEI",
-   "name": "Sei (SEI)",
+   "id": "FIL",
+   "name": "Filecoin (FIL)",
    "group": "Cripto",
-   "cm": "sei"
+   "cm": "fil"
   },
   {
-   "id": "PENGU",
-   "name": "Pudgy Penguins (PENGU)",
+   "id": "VET",
+   "name": "VeChain (VET)",
    "group": "Cripto",
-   "cm": "pengu"
+   "cm": "vet"
+  },
+  {
+   "id": "AERO",
+   "name": "Aero (AERO)",
+   "group": "Cripto",
+   "cm": "aero"
+  },
+  {
+   "id": "NEXO",
+   "name": "Nexo (NEXO)",
+   "group": "Cripto",
+   "cm": "nexo"
+  },
+  {
+   "id": "RAY",
+   "name": "Raydium (RAY)",
+   "group": "Cripto",
+   "cm": "ray"
+  },
+  {
+   "id": "STX-USD",
+   "name": "Stacks (STX)",
+   "group": "Cripto",
+   "cm": "stx"
+  },
+  {
+   "id": "FLR",
+   "name": "Flare (FLR)",
+   "group": "Cripto",
+   "cm": "flr"
+  },
+  {
+   "id": "PYTH",
+   "name": "Pyth Network (PYTH)",
+   "group": "Cripto",
+   "cm": "pyth"
+  },
+  {
+   "id": "ETHFI",
+   "name": "ether.fi (ETHFI)",
+   "group": "Cripto",
+   "cm": "ethfi"
   },
   {
    "id": "BSV",
@@ -4329,10 +4293,16 @@
    "cm": "bsv"
   },
   {
-   "id": "CRV",
-   "name": "Curve DAO Token (CRV)",
+   "id": "APT",
+   "name": "Aptos (APT)",
    "group": "Cripto",
-   "cm": "crv"
+   "cm": "apt"
+  },
+  {
+   "id": "TRUMP",
+   "name": "OFFICIAL TRUMP (TRUMP)",
+   "group": "Cripto",
+   "cm": "trump"
   },
   {
    "id": "SUN",
@@ -4347,58 +4317,46 @@
    "cm": "spx"
   },
   {
-   "id": "XTZ",
-   "name": "Tezos (XTZ)",
-   "group": "Cripto",
-   "cm": "xtz"
-  },
-  {
-   "id": "LUNC",
-   "name": "Terra Classic (LUNC)",
-   "group": "Cripto",
-   "yahoo": "LUNC-USD"
-  },
-  {
-   "id": "GNO",
-   "name": "Gnosis (GNO)",
-   "group": "Cripto",
-   "cm": "gno"
-  },
-  {
-   "id": "VIRTUAL",
-   "name": "Virtuals Protocol (VIRTUAL)",
-   "group": "Cripto",
-   "cm": "virtual"
-  },
-  {
-   "id": "TRUMP",
-   "name": "OFFICIAL TRUMP (TRUMP)",
-   "group": "Cripto",
-   "cm": "trump"
-  },
-  {
    "id": "MON",
    "name": "Monad (MON)",
    "group": "Cripto",
    "yahoo": "MON-USD"
   },
   {
-   "id": "PENDLE",
-   "name": "Pendle (PENDLE)",
+   "id": "TIA",
+   "name": "Celestia (TIA)",
    "group": "Cripto",
-   "cm": "pendle"
+   "cm": "tia"
   },
   {
-   "id": "STRK",
-   "name": "Starknet (STRK)",
+   "id": "SEI",
+   "name": "Sei (SEI)",
    "group": "Cripto",
-   "cm": "strk"
+   "cm": "sei"
   },
   {
-   "id": "SENT",
-   "name": "Sentient (SENT)",
+   "id": "PENGU",
+   "name": "Pudgy Penguins (PENGU)",
    "group": "Cripto",
-   "cm": "sent"
+   "cm": "pengu"
+  },
+  {
+   "id": "XTZ",
+   "name": "Tezos (XTZ)",
+   "group": "Cripto",
+   "cm": "xtz"
+  },
+  {
+   "id": "CRV",
+   "name": "Curve DAO Token (CRV)",
+   "group": "Cripto",
+   "cm": "crv"
+  },
+  {
+   "id": "KITE",
+   "name": "Kite (KITE)",
+   "group": "Cripto",
+   "cm": "kite"
   },
   {
    "id": "BEAM",
@@ -4407,34 +4365,52 @@
    "yahoo": "BEAM-USD"
   },
   {
+   "id": "FET",
+   "name": "Artificial Superintelligence Alliance (FET)",
+   "group": "Cripto",
+   "cm": "fet"
+  },
+  {
+   "id": "VIRTUAL",
+   "name": "Virtuals Protocol (VIRTUAL)",
+   "group": "Cripto",
+   "cm": "virtual"
+  },
+  {
+   "id": "GNO",
+   "name": "Gnosis (GNO)",
+   "group": "Cripto",
+   "cm": "gno"
+  },
+  {
+   "id": "LUNC",
+   "name": "Terra Classic (LUNC)",
+   "group": "Cripto",
+   "yahoo": "LUNC-USD"
+  },
+  {
+   "id": "SENT",
+   "name": "Sentient (SENT)",
+   "group": "Cripto",
+   "cm": "sent"
+  },
+  {
+   "id": "WLFI",
+   "name": "World Liberty Financial (WLFI)",
+   "group": "Cripto",
+   "cm": "wlfi"
+  },
+  {
+   "id": "PENDLE",
+   "name": "Pendle (PENDLE)",
+   "group": "Cripto",
+   "cm": "pendle"
+  },
+  {
    "id": "BONK",
    "name": "Bonk (BONK)",
    "group": "Cripto",
    "cm": "bonk"
-  },
-  {
-   "id": "RUNE",
-   "name": "THORChain (RUNE)",
-   "group": "Cripto",
-   "cm": "rune"
-  },
-  {
-   "id": "IMX",
-   "name": "Immutable (IMX)",
-   "group": "Cripto",
-   "cm": "imx"
-  },
-  {
-   "id": "COMP",
-   "name": "Compound (COMP)",
-   "group": "Cripto",
-   "cm": "comp"
-  },
-  {
-   "id": "DCR",
-   "name": "Decred (DCR)",
-   "group": "Cripto",
-   "cm": "dcr"
   },
   {
    "id": "KAIA",
@@ -4447,6 +4423,30 @@
    "name": "AINFT (NFT)",
    "group": "Cripto",
    "cm": "nft"
+  },
+  {
+   "id": "RUNE",
+   "name": "THORChain (RUNE)",
+   "group": "Cripto",
+   "cm": "rune"
+  },
+  {
+   "id": "GOMINING",
+   "name": "GoМining (GOMINING)",
+   "group": "Cripto",
+   "cm": "gomining"
+  },
+  {
+   "id": "CFX",
+   "name": "Conflux (CFX)",
+   "group": "Cripto",
+   "cm": "cfx"
+  },
+  {
+   "id": "GRT",
+   "name": "The Graph (GRT)",
+   "group": "Cripto",
+   "cm": "grt"
   }
  ]
 }
